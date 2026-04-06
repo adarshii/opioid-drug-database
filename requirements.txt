@@ -1,4 +1,6 @@
-streamlit
+streamlit>=1.28.0
 rdkit-pypi
 pandas
 requests
+PyYAML
+plotly
